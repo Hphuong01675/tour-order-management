@@ -1,0 +1,194 @@
+.tours-lazy-load-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.lazy-load-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.lazy-load-title {
+    margin: 0;
+    font-size: 32px;
+    font-weight: bold;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.lazy-load-subtitle {
+    margin: 10px 0 0 0;
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.category-selector-wrapper {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    margin: 0 20px 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.category-selector {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.category-selector label {
+    font-weight: 600;
+    color: #333;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.tours-lazy-load-container {
+    padding: 20px;
+}
+
+.category-tour-card {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+
+.category-tour-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-8px);
+}
+
+.category-tour-image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 75%;
+    overflow: hidden;
+    background: #f0f0f0;
+    border-radius: 8px 8px 0 0;
+}
+
+.category-tour-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.category-tour-card:hover .category-tour-image {
+    transform: scale(1.08);
+}
+
+.category-discount-tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+.category-hot-selling-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+.category-tour-name {
+    margin: 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 0 12px;
+}
+
+.category-tour-meta {
+    font-size: 12px;
+    color: #666;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 0 12px;
+    margin: 8px 0;
+}
+
+.category-tour-category {
+    padding: 0 12px;
+    margin: 8px 0;
+}
+
+.category-tour-services {
+    padding: 0 12px;
+    margin: 8px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.category-tour-price {
+    padding: 8px 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .lazy-load-title {
+        font-size: 24px;
+    }
+
+    .lazy-load-subtitle {
+        font-size: 14px;
+    }
+
+    .category-selector {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .category-tour-name {
+        font-size: 13px;
+    }
+
+    .category-tour-meta {
+        font-size: 11px;
+        gap: 8px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .tours-lazy-load-page {
+        background: #f5f7fa;
+    }
+
+    .lazy-load-header {
+        margin-bottom: 20px;
+    }
+
+    .lazy-load-title {
+        font-size: 20px;
+    }
+
+    .category-selector-wrapper {
+        margin: 0 10px 20px;
+    }
+
+    .tours-lazy-load-container {
+        padding: 10px;
+    }
+}
+

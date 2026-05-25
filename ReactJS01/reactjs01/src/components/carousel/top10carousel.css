@@ -1,0 +1,172 @@
+.top10-carousel-section {
+    margin: 30px 0;
+    padding: 20px;
+    background: #fafafa;
+    border-radius: 8px;
+}
+
+.top10-section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.top10-header-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.top10-section-icon {
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+}
+
+.top10-header-title h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #333;
+}
+
+.top10-pagination-controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.top10-page-indicator {
+    font-size: 14px;
+    color: #666;
+    min-width: 50px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.top10-nav-btn {
+    font-size: 16px;
+    padding: 8px;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.top10-nav-btn:hover:not(:disabled) {
+    background-color: #1890ff;
+    color: white;
+}
+
+.top10-nav-btn:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.top10-carousel-content {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.top10-tour-card {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.top10-tour-card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+    transform: translateY(-4px);
+}
+
+.top10-tour-image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 75%;
+    overflow: hidden;
+    background: #f0f0f0;
+}
+
+.top10-tour-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.top10-tour-card:hover .top10-tour-image {
+    transform: scale(1.05);
+}
+
+.top10-discount-tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 10;
+}
+
+.top10-tour-name {
+    margin: 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.top10-tour-meta {
+    font-size: 12px;
+    color: #666;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.top10-tour-category {
+    margin: 8px 0;
+}
+
+.top10-tour-price {
+    font-size: 14px;
+    color: #d9534f;
+    font-weight: bold;
+}
+
+.top10-tour-stock {
+    font-size: 12px;
+    color: #999;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .top10-section-header {
+        flex-direction: column;
+        gap: 12px;
+        align-items: flex-start;
+    }
+
+    .top10-header-title h2 {
+        font-size: 18px;
+    }
+
+    .top10-pagination-controls {
+        align-self: flex-start;
+    }
+
+    .top10-tour-name {
+        font-size: 13px;
+    }
+
+    .top10-tour-meta {
+        font-size: 11px;
+    }
+}
+

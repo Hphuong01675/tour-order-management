@@ -1,0 +1,216 @@
+.all-tours-lazy-load-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.all-tours-header {
+    background: linear-gradient(135deg, #1890ff 0%, #722ed1 100%);
+    color: white;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.all-tours-title {
+    margin: 0;
+    font-size: 32px;
+    font-weight: bold;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.all-tours-subtitle {
+    margin: 10px 0 5px 0;
+    font-size: 16px;
+    opacity: 0.95;
+    font-weight: 600;
+}
+
+.all-tours-hint {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.all-tours-container {
+    padding: 20px;
+}
+
+.all-tours-card {
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: white;
+    overflow: hidden;
+}
+
+.all-tours-card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transform: translateY(-8px);
+    cursor: pointer;
+}
+
+.all-tours-image-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 75%;
+    overflow: hidden;
+    background: #f0f0f0;
+    border-radius: 8px 8px 0 0;
+}
+
+.all-tours-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.all-tours-card:hover .all-tours-image {
+    transform: scale(1.08);
+}
+
+.all-tours-discount-tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.all-tours-hot-selling-tag {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.all-tours-name {
+    margin: 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 0 12px;
+}
+
+.all-tours-meta {
+    font-size: 12px;
+    color: #666;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 0 12px;
+    margin: 8px 0;
+}
+
+.all-tours-category {
+    padding: 0 12px;
+    margin: 8px 0;
+}
+
+.all-tours-services {
+    padding: 0 12px;
+    margin: 8px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.all-tours-services .ant-tag {
+    font-size: 11px;
+    margin-right: 4px;
+}
+
+.all-tours-price {
+    padding: 8px 12px;
+    border-top: 1px solid #f0f0f0;
+    margin-top: auto;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.all-tours-card {
+    animation: fadeIn 0.3s ease;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .all-tours-title {
+        font-size: 24px;
+    }
+
+    .all-tours-subtitle {
+        font-size: 14px;
+    }
+
+    .all-tours-hint {
+        font-size: 12px;
+    }
+
+    .all-tours-name {
+        font-size: 13px;
+    }
+
+    .all-tours-meta {
+        font-size: 11px;
+        gap: 8px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .all-tours-lazy-load-page {
+        background: #f5f7fa;
+    }
+
+    .all-tours-header {
+        margin-bottom: 20px;
+        padding: 0;
+    }
+
+    .all-tours-title {
+        font-size: 20px;
+    }
+
+    .all-tours-container {
+        padding: 10px;
+    }
+
+    .all-tours-card {
+        margin-bottom: 10px;
+    }
+}
+
+/* Loading states */
+.ant-skeleton {
+    padding: 12px;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
